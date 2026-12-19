@@ -12,7 +12,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const text =
-  "Sorry — I joined the call on mute, presented to my cat for twenty minutes, and only realized when she left the meeting.";
+  "Sorry — I attended the wrong meeting so confidently they gave me action items, and I have already finished two of them.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
@@ -27,3 +27,9 @@ writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
 // Mute buttons have humbled better presenters than this.
 // The cat as audience of one is instantly visual and sad.
 // This was the strongest scene-plus-reversal of the sixteen.
+
+// Optimization pass 2026-12-19 05:21 PST, sixteen candidates written.
+// Wrong meeting confidence is a classic scene.
+// Action items prove they believed the performance.
+// Already finished two is the unexpected twist.
+// Second look 05:21: strongest scene-plus-reversal kept, wording final.
