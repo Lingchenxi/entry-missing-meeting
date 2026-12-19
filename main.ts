@@ -12,7 +12,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const text =
-  "Sorry — I attended the wrong meeting so confidently they gave me action items, and I have already finished two of them.";
+  "Sorry — I joined the wrong meeting, presented for ten minutes, and got applauded for a decision in a department I don't work in.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
@@ -33,3 +33,6 @@ writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
 // Action items prove they believed the performance.
 // Already finished two is the unexpected twist.
 // Second look 05:21: strongest scene-plus-reversal kept, wording final.
+// Optimization pass 2026-12-19 13:10 PST, eight candidates written.
+// Presenting in the wrong department and getting applauded.
+// Ten confident minutes explain the absence completely.
